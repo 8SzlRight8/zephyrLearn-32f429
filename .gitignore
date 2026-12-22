@@ -1,0 +1,25 @@
+# Zephyr build artifacts
+/build/
+/build-*/
+/twister-out/
+
+# West workspace content fetched by `west update` (not project sources)
+/.west/
+/zephyr/
+/modules/
+*.elf
+*.bin
+*.hex
+*.map
+*.dts.pre.tmp
+*.dts_compiled
+
+# West workspace metadata (created in the parent workspace directory)
+/.west/
+
+# Editors / OS
+.DS_Store
+.vscode/ipch/
+.idea/
+__pycache__/
+*.pyc

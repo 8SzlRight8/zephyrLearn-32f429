@@ -1,0 +1,8 @@
+# clangd project configuration for Zephyr builds.
+# `west build` writes compile_commands.json into the build directory.
+CompileFlags:
+  CompilationDatabase: build
+  # GCC-only flags from the Zephyr build that clangd does not understand.
+  Remove:
+    - -mfp16-format=ieee
+    - -fno-reorder-functions

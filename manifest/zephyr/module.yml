@@ -1,0 +1,5 @@
+name: zephy_pro
+
+build:
+  settings:
+    board_root: ..

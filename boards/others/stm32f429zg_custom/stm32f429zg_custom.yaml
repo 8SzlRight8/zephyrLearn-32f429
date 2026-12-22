@@ -1,0 +1,13 @@
+identifier: stm32f429zg_custom
+name: STM32F429ZGT6 Custom Board
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+ram: 192
+flash: 1024
+supported:
+  - gpio
+  - serial
+  - buzzer
+vendor: others

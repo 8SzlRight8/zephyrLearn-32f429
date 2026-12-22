@@ -1,0 +1,19 @@
+# West manifest for the STM32F429ZGT6 buzzer project (T2 topology).
+#
+# This repository is the manifest repository. Zephyr and the required HAL
+# modules are fetched into the parent workspace directory via `west update`.
+
+manifest:
+  remotes:
+    - name: zephyrproject-rtos
+      url-base: https://github.com/zephyrproject-rtos
+
+  projects:
+    - name: zephyr
+      remote: zephyrproject-rtos
+      revision: v4.5.1
+      import:
+        # Only clone the modules needed by this board/application.
+        name-allowlist:
+          - cmsis_6    # CMSIS headers required by the ARM Cortex-M port
+          - hal_stm32  # STM32Cube HAL/LL and STM32 pinctrl DTS definitions

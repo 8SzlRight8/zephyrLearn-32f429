@@ -1,0 +1,6 @@
+board:
+  name: stm32f429zg_custom
+  full_name: STM32F429ZGT6 Custom Board
+  vendor: others
+  socs:
+    - name: stm32f429xx

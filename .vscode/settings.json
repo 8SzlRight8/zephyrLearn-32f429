@@ -1,0 +1,29 @@
+{
+    "clangd.arguments": [
+        "--background-index",
+        "--header-insertion=never"
+    ],
+    "clangd.onConfigChanged": "restart",
+    "cmake.configureOnOpen": false,
+    "cmake.automaticReconfigure": false,
+    "cmake.configureOnEdit": false,
+    "devicetree.defaultBindingType": "Zephyr",
+    "devicetree.defaultZephyrBindings": [
+        "zephyr/dts/bindings",
+        "modules/hal/stm32/dts/bindings"
+    ],
+    "devicetree.defaultIncludePaths": [
+        "zephyr/dts",
+        "zephyr/dts/arm",
+        "zephyr/dts/common",
+        "zephyr/dts/vendor",
+        "zephyr/include",
+        "modules/hal/stm32/dts"
+    ],
+    "search.exclude": {
+        "build/**": true
+    },
+    "files.watcherExclude": {
+        "**/build/**": true
+    }
+}
